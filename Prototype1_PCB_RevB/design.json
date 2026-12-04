@@ -1,0 +1,626 @@
+{
+  "root": "7d5e0ecf-7fc1-493a-bf7d-1988d8dfb78b",
+  "components": [
+    {
+      "ref": "U1",
+      "value": "INA849DR",
+      "footprint": "Prototype1:SOIC-8_3.9x4.9mm_P1.27mm",
+      "nets": {
+        "1": "COIL_N",
+        "2": "RG_N",
+        "3": "RG_P",
+        "4": "COIL_P",
+        "5": "VEE",
+        "6": "GND",
+        "7": "VIN",
+        "8": "VCC"
+      },
+      "x": 42,
+      "y": 46,
+      "rot": 0,
+      "mpn": "INA849DR",
+      "uuid": "054e4259-fb01-462f-8a44-d81249b89956",
+      "kind": "INA"
+    },
+    {
+      "ref": "U2",
+      "value": "NE5532D8R2G",
+      "footprint": "Prototype1:SOIC-8_3.9x4.9mm_P1.27mm",
+      "nets": {
+        "1": "HP",
+        "2": "SUM",
+        "3": "QNODE",
+        "4": "VEE",
+        "5": "GND",
+        "6": "INT1",
+        "7": "BP",
+        "8": "VCC"
+      },
+      "x": 60,
+      "y": 46,
+      "rot": 0,
+      "mpn": "NE5532D8R2G",
+      "uuid": "5a57e0b5-5515-4a83-84bb-bff8176b542f",
+      "kind": "NE"
+    },
+    {
+      "ref": "U3",
+      "value": "NE5532D8R2G",
+      "footprint": "Prototype1:SOIC-8_3.9x4.9mm_P1.27mm",
+      "nets": {
+        "1": "LP",
+        "2": "INT2",
+        "3": "GND",
+        "4": "VEE",
+        "5": "AMP_IN",
+        "6": "AMP_FB",
+        "7": "OUT",
+        "8": "VCC"
+      },
+      "x": 86,
+      "y": 46,
+      "rot": 0,
+      "mpn": "NE5532D8R2G",
+      "uuid": "9e7da313-926f-41cd-811a-2e1731d53b9b",
+      "kind": "NE"
+    },
+    {
+      "ref": "J1",
+      "value": "COIL INPUT",
+      "footprint": "Prototype1:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "nets": {
+        "1": "COIL_P",
+        "2": "COIL_N"
+      },
+      "x": 26,
+      "y": 48.54,
+      "rot": 90,
+      "mpn": "Phoenix MKDS 1,5/2-5,08",
+      "uuid": "4c2c90c0-a102-4cdb-a033-964a66c7ebfd",
+      "kind": "J"
+    },
+    {
+      "ref": "J2",
+      "value": "POWER +/-10V",
+      "footprint": "Prototype1:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+      "nets": {
+        "1": "VCC",
+        "2": "GND",
+        "3": "VEE"
+      },
+      "x": 35,
+      "y": 77,
+      "rot": 0,
+      "mpn": "Phoenix MKDS 1,5/3-5,08",
+      "uuid": "fac1edf2-03f5-4b37-a708-4a03c54ec3bc",
+      "kind": "J"
+    },
+    {
+      "ref": "J3",
+      "value": "ANALOG OUT",
+      "footprint": "Prototype1:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "nets": {
+        "1": "OUT",
+        "2": "GND"
+      },
+      "x": 105,
+      "y": 49,
+      "rot": 90,
+      "mpn": "Phoenix MKDS 1,5/2-5,08",
+      "uuid": "665b96b2-802e-460d-bfa1-f7ac8257daab",
+      "kind": "J"
+    },
+    {
+      "ref": "J4",
+      "value": "FREQ GANG A",
+      "footprint": "Prototype1:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+      "nets": {
+        "1": "HP",
+        "2": "INT1",
+        "3": "INT1"
+      },
+      "x": 51,
+      "y": 28,
+      "rot": 0,
+      "mpn": "Phoenix MKDS 1,5/3-5,08",
+      "uuid": "0cc8dbb2-2a6f-45b0-b37f-8e9f51f2f1a8",
+      "kind": "J"
+    },
+    {
+      "ref": "J5",
+      "value": "FREQ GANG B",
+      "footprint": "Prototype1:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+      "nets": {
+        "1": "BP",
+        "2": "INT2",
+        "3": "INT2"
+      },
+      "x": 75,
+      "y": 28,
+      "rot": 0,
+      "mpn": "Phoenix MKDS 1,5/3-5,08",
+      "uuid": "68494fec-dbac-4df3-a014-1fbf964785c8",
+      "kind": "J"
+    },
+    {
+      "ref": "R1",
+      "value": "1M",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "COIL_P",
+        "2": "GND"
+      },
+      "x": 37,
+      "y": 50.1,
+      "rot": 270,
+      "mpn": "",
+      "uuid": "109d7168-6d29-4cfc-ab25-6fecdaf0970d",
+      "kind": "R"
+    },
+    {
+      "ref": "R2",
+      "value": "1M",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "COIL_N",
+        "2": "GND"
+      },
+      "x": 37,
+      "y": 41.9,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "c5c61cfb-a7dc-48ec-8b74-afb6530942b2",
+      "kind": "R"
+    },
+    {
+      "ref": "R3",
+      "value": "60.4",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "RG_N",
+        "2": "RG_P"
+      },
+      "x": 37.3,
+      "y": 46,
+      "rot": 270,
+      "mpn": "",
+      "uuid": "0e0cac42-838c-4e0a-93d7-1fb250bf6e17",
+      "kind": "R"
+    },
+    {
+      "ref": "R4",
+      "value": "50k 0.1%",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "LP",
+        "2": "SUM"
+      },
+      "x": 52,
+      "y": 40,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "321408a0-e14a-4569-b650-c4c2f63080ff",
+      "kind": "R"
+    },
+    {
+      "ref": "R5",
+      "value": "50k 0.1%",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "HP",
+        "2": "SUM"
+      },
+      "x": 54,
+      "y": 43.5,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "b56e1efe-3eee-40cd-bcc1-960c03d7915b",
+      "kind": "R"
+    },
+    {
+      "ref": "R6",
+      "value": "50k 0.1%",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "VIN",
+        "2": "QNODE"
+      },
+      "x": 48,
+      "y": 49,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "9795cb4c-7ded-4ef9-91c9-4f6cc4fe00f1",
+      "kind": "R"
+    },
+    {
+      "ref": "R7",
+      "value": "50k 0.1%",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "BP",
+        "2": "QNODE"
+      },
+      "x": 54,
+      "y": 52,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "3fc9f9b1-e522-424c-ba7c-35e26483b86a",
+      "kind": "R"
+    },
+    {
+      "ref": "R8",
+      "value": "820",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "QNODE",
+        "2": "QLOW"
+      },
+      "x": 55,
+      "y": 58,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "6760157f-65f7-45d2-9826-3465cea08e73",
+      "kind": "R"
+    },
+    {
+      "ref": "RV1",
+      "value": "10k Q ADJUST",
+      "footprint": "Prototype1:Potentiometer_Bourns_3296W_Vertical",
+      "nets": {
+        "1": "QLOW",
+        "2": "GND",
+        "3": "GND"
+      },
+      "x": 63,
+      "y": 66,
+      "rot": 0,
+      "mpn": "3296W-1-103LF",
+      "uuid": "2132f3a6-e551-43c7-9f36-2aebc87316dd",
+      "kind": "RV"
+    },
+    {
+      "ref": "C1",
+      "value": "1n 1%",
+      "footprint": "Prototype1:C_Rect_L7.2mm_W4.5mm_P5.00mm",
+      "nets": {
+        "1": "BP",
+        "2": "INT1"
+      },
+      "x": 66,
+      "y": 36,
+      "rot": 0,
+      "mpn": "PFR5102F100J11L4BULK",
+      "uuid": "1d25a76a-1db3-4074-811e-d07b0c5e464c",
+      "kind": "C"
+    },
+    {
+      "ref": "C2",
+      "value": "1n 1%",
+      "footprint": "Prototype1:C_Rect_L7.2mm_W4.5mm_P5.00mm",
+      "nets": {
+        "1": "LP",
+        "2": "INT2"
+      },
+      "x": 78,
+      "y": 38,
+      "rot": 0,
+      "mpn": "PFR5102F100J11L4BULK",
+      "uuid": "ac5bc9b3-dc7b-4629-9c1c-73c8c7ec97de",
+      "kind": "C"
+    },
+    {
+      "ref": "C3",
+      "value": "10u 25V X7R",
+      "footprint": "Prototype1:C_1210_3225Metric",
+      "nets": {
+        "1": "BP",
+        "2": "AMP_IN"
+      },
+      "x": 78,
+      "y": 55,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "7bfdedba-aa17-4da8-92f2-775af24eea64",
+      "kind": "C"
+    },
+    {
+      "ref": "C4",
+      "value": "10u 25V X7R",
+      "footprint": "Prototype1:C_1210_3225Metric",
+      "nets": {
+        "1": "AC_GND",
+        "2": "GND"
+      },
+      "x": 92,
+      "y": 65,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "92b93f4b-b200-46ec-a5b6-a75f134da1b4",
+      "kind": "C"
+    },
+    {
+      "ref": "R9",
+      "value": "100k",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "AMP_IN",
+        "2": "GND"
+      },
+      "x": 83,
+      "y": 55,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "0031be7d-d4e2-493c-8a50-78500976480a",
+      "kind": "R"
+    },
+    {
+      "ref": "R10",
+      "value": "360k",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "OUT",
+        "2": "AMP_FB"
+      },
+      "x": 95,
+      "y": 43,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "e971a7e0-8888-437a-93cc-033bbedf8950",
+      "kind": "R"
+    },
+    {
+      "ref": "R11",
+      "value": "1k",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "AMP_FB",
+        "2": "AC_GND"
+      },
+      "x": 92,
+      "y": 57,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "54485e74-a4f8-4f9d-930e-634dce81b560",
+      "kind": "R"
+    },
+    {
+      "ref": "R12",
+      "value": "100k",
+      "footprint": "Prototype1:R_0805_2012Metric",
+      "nets": {
+        "1": "OUT",
+        "2": "GND"
+      },
+      "x": 98,
+      "y": 56,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "b359f6df-fde6-4ff7-bdad-e16f17fd7121",
+      "kind": "R"
+    },
+    {
+      "ref": "C5",
+      "value": "100n 50V X7R",
+      "footprint": "Prototype1:C_0805_2012Metric",
+      "nets": {
+        "1": "VCC",
+        "2": "GND"
+      },
+      "x": 44.475,
+      "y": 41.4,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "ba058fda-602b-47e9-9d14-eb3e7cba6336",
+      "kind": "C"
+    },
+    {
+      "ref": "C6",
+      "value": "100n 50V X7R",
+      "footprint": "Prototype1:C_0805_2012Metric",
+      "nets": {
+        "1": "VEE",
+        "2": "GND"
+      },
+      "x": 44.475,
+      "y": 50.6,
+      "rot": 270,
+      "mpn": "",
+      "uuid": "dec8cd60-a933-4477-9164-7669ee750f69",
+      "kind": "C"
+    },
+    {
+      "ref": "C7",
+      "value": "100n 50V X7R",
+      "footprint": "Prototype1:C_0805_2012Metric",
+      "nets": {
+        "1": "VCC",
+        "2": "GND"
+      },
+      "x": 62.475,
+      "y": 41.4,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "72fcc0e8-a192-492c-98d7-a203b7be2873",
+      "kind": "C"
+    },
+    {
+      "ref": "C8",
+      "value": "100n 50V X7R",
+      "footprint": "Prototype1:C_0805_2012Metric",
+      "nets": {
+        "1": "VEE",
+        "2": "GND"
+      },
+      "x": 57.525,
+      "y": 50.6,
+      "rot": 270,
+      "mpn": "",
+      "uuid": "5429ac20-9b15-4694-b93e-ac7392ce4443",
+      "kind": "C"
+    },
+    {
+      "ref": "C9",
+      "value": "100n 50V X7R",
+      "footprint": "Prototype1:C_0805_2012Metric",
+      "nets": {
+        "1": "VCC",
+        "2": "GND"
+      },
+      "x": 88.475,
+      "y": 41.4,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "a9a7679f-6956-499e-908c-effa39142baf",
+      "kind": "C"
+    },
+    {
+      "ref": "C10",
+      "value": "100n 50V X7R",
+      "footprint": "Prototype1:C_0805_2012Metric",
+      "nets": {
+        "1": "VEE",
+        "2": "GND"
+      },
+      "x": 83.525,
+      "y": 50.6,
+      "rot": 270,
+      "mpn": "",
+      "uuid": "01a89cc5-efbe-4c68-b4fd-a3276f0885d3",
+      "kind": "C"
+    },
+    {
+      "ref": "C11",
+      "value": "10u 25V X7R",
+      "footprint": "Prototype1:C_1210_3225Metric",
+      "nets": {
+        "1": "VCC",
+        "2": "GND"
+      },
+      "x": 35,
+      "y": 67.5,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "d8f992fd-1b87-4f6f-9f38-aa3755f5727a",
+      "kind": "C"
+    },
+    {
+      "ref": "C12",
+      "value": "10u 25V X7R",
+      "footprint": "Prototype1:C_1210_3225Metric",
+      "nets": {
+        "1": "VEE",
+        "2": "GND"
+      },
+      "x": 45.16,
+      "y": 67.5,
+      "rot": 90,
+      "mpn": "",
+      "uuid": "9e5f76a2-0f99-4a91-bdc1-4ab3728c47ec",
+      "kind": "C"
+    },
+    {
+      "ref": "TP1",
+      "value": "VIN",
+      "footprint": "Prototype1:TestPoint_Pad_D1.5mm",
+      "nets": {
+        "1": "VIN"
+      },
+      "x": 46,
+      "y": 37,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "6560509b-b1d1-44c9-aeda-de2691f18844",
+      "kind": "TP"
+    },
+    {
+      "ref": "TP2",
+      "value": "BP",
+      "footprint": "Prototype1:TestPoint_Pad_D1.5mm",
+      "nets": {
+        "1": "BP"
+      },
+      "x": 71,
+      "y": 54,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "00ca7c75-a6ac-4f7c-a8ba-92de7f8c09ab",
+      "kind": "TP"
+    },
+    {
+      "ref": "TP3",
+      "value": "OUT",
+      "footprint": "Prototype1:TestPoint_Pad_D1.5mm",
+      "nets": {
+        "1": "OUT"
+      },
+      "x": 100,
+      "y": 60,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "446d9d85-8501-418d-b91e-80144a59a88d",
+      "kind": "TP"
+    },
+    {
+      "ref": "TP4",
+      "value": "GND",
+      "footprint": "Prototype1:TestPoint_Pad_D1.5mm",
+      "nets": {
+        "1": "GND"
+      },
+      "x": 100,
+      "y": 67,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "17a23025-2000-4219-9311-c3d9e7d42c35",
+      "kind": "TP"
+    },
+    {
+      "ref": "H1",
+      "value": "M3",
+      "footprint": "Prototype1:MountingHole_3.2mm_M3",
+      "nets": {},
+      "x": 24,
+      "y": 24,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "0565732a-e8bf-4e5e-9390-140d53d297af",
+      "kind": "H"
+    },
+    {
+      "ref": "H2",
+      "value": "M3",
+      "footprint": "Prototype1:MountingHole_3.2mm_M3",
+      "nets": {},
+      "x": 106,
+      "y": 24,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "3c83fdae-877d-4f85-af1f-d16a589bf799",
+      "kind": "H"
+    },
+    {
+      "ref": "H3",
+      "value": "M3",
+      "footprint": "Prototype1:MountingHole_3.2mm_M3",
+      "nets": {},
+      "x": 24,
+      "y": 81,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "729ac9bc-e5c0-4731-9b9b-593a1d6cf90f",
+      "kind": "H"
+    },
+    {
+      "ref": "H4",
+      "value": "M3",
+      "footprint": "Prototype1:MountingHole_3.2mm_M3",
+      "nets": {},
+      "x": 106,
+      "y": 81,
+      "rot": 0,
+      "mpn": "",
+      "uuid": "52b4f682-4738-4e9a-9721-23a4999c6d75",
+      "kind": "H"
+    }
+  ]
+}

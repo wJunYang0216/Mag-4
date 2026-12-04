@@ -1,0 +1,40 @@
+{
+  "topology_matches_user_schematic_except_output_testpoint_and_combined_pot": true,
+  "UAF42AU_pin3": "VIN through internal 50k",
+  "UAF42AU_pin4": "Q control junction",
+  "fixed_resistor_and_capacitor_packages": "1206",
+  "copper_layers": 2,
+  "outline_centerline_mm": [
+    70,
+    65
+  ],
+  "pot_pad_centers_mm": {
+    "1": [
+      59.0,
+      24.0
+    ],
+    "2": [
+      64.0,
+      24.0
+    ],
+    "3": [
+      69.0,
+      24.0
+    ],
+    "4": [
+      59.0,
+      29.0
+    ],
+    "5": [
+      64.0,
+      29.0
+    ],
+    "6": [
+      69.0,
+      29.0
+    ]
+  },
+  "pot_drill_mm": 1.5,
+  "mechanical_source": "https://www.bourns.com/docs/product-datasheets/PDB18.pdf page 3 PDB182-K",
+  "physical_fit_verified": false
+}

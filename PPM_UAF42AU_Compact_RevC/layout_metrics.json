@@ -1,0 +1,20 @@
+{
+  "coil_input_mm": {
+    "positive": 16.273307,
+    "negative": 16.273307
+  },
+  "rg_connection_mm": {
+    "negative": 3.067762,
+    "positive": 3.067762
+  },
+  "bypass_pin_to_cap_mm": {
+    "C5": 2.13359,
+    "C6": 2.13359,
+    "C7": 2.905222,
+    "C8": 3.564214
+  },
+  "remaining_degree2_90_degree_corners": 0,
+  "coil_pair_width_mm": 0.25,
+  "coil_pair_central_gap_mm": 0.25,
+  "coil_pair_vias": 0
+}

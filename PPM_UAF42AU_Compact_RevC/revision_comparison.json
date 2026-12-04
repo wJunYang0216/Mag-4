@@ -1,0 +1,44 @@
+{
+  "previous": {
+    "amplifier_to_C3_mm": 20.756602,
+    "C3_to_output_connector_mm": 34.395058,
+    "combined_output_copper_mm": 55.1517,
+    "vias_by_net": {
+      "/BP_AC_Coupled": 2,
+      "/VIN": 2,
+      "GND": 14,
+      "/Qadj": 2,
+      "Net-(U2-AUXILIARYOPAMP-IN)": 2,
+      "/VCC": 2,
+      "/INT1": 1,
+      "/VEE": 2
+    }
+  },
+  "compact": {
+    "amplifier_to_C3_mm": 19.854233,
+    "C3_to_output_connector_mm": 13.838708,
+    "combined_output_copper_mm": 33.6929,
+    "vias_by_net": {
+      "/VEE": 2,
+      "GND": 40,
+      "/VCC": 2,
+      "/BP_AC_Coupled": 2,
+      "Net-(U2-AUXILIARYOPAMP-IN)": 2,
+      "/INT1": 1,
+      "/VIN": 2,
+      "/Qadj": 2
+    }
+  },
+  "output_copper_reduction_percent": 38.9,
+  "board_dimensions_mm": {
+    "previous": [
+      92,
+      65
+    ],
+    "compact": [
+      70,
+      65
+    ]
+  },
+  "area_reduction_percent": 23.9
+}

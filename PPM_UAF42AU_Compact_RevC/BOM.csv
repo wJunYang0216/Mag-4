@@ -1,0 +1,31 @@
+Reference,Value,Footprint,Selection / note
+C1,10-15nF,Prototype1:C_1206_3216Metric,10-15nF selection pending; 1206; prefer low-leakage C0G/NP0; verify voltage rating
+C2,10-15nF,Prototype1:C_1206_3216Metric,10-15nF selection pending; 1206; prefer low-leakage C0G/NP0; verify voltage rating
+C3,10-15nF,Prototype1:C_1206_3216Metric,10-15nF selection pending; 1206; prefer low-leakage C0G/NP0; verify voltage rating
+C5,100n C0G 50V,Prototype1:C_1206_3216Metric,100nF C0G/NP0 50V 1206; exact ordering code pending
+C6,100n C0G 50V,Prototype1:C_1206_3216Metric,100nF C0G/NP0 50V 1206; exact ordering code pending
+C7,100n C0G 50V,Prototype1:C_1206_3216Metric,100nF C0G/NP0 50V 1206; exact ordering code pending
+C8,100n C0G 50V,Prototype1:C_1206_3216Metric,100nF C0G/NP0 50V 1206; exact ordering code pending
+H1,M3,Prototype1:MountingHole_3.2mm_M3,
+H2,M3,Prototype1:MountingHole_3.2mm_M3,
+H3,M3,Prototype1:MountingHole_3.2mm_M3,
+H4,M3,Prototype1:MountingHole_3.2mm_M3,
+J1,COIL INPUT,"Prototype1:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+J2,POWER +/-10V,"Prototype1:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+J3,Output,"Prototype1:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","Phoenix MKDS 1,5/2-5,08 footprint; replaces incorrect TSOP footprint"
+R1,2M,Prototype1:R_1206_3216Metric,Matched 2M pair
+R2,2M,Prototype1:R_1206_3216Metric,Matched 2M pair
+R3,5.1,Prototype1:R_1206_3216Metric,
+R4,TBD,Prototype1:R_1206_3216Metric,Value pending; final amplifier gain=1+R4/R5; populate feedback resistor before operation
+R5,1k,Prototype1:R_1206_3216Metric,
+R6,106k,Prototype1:R_1206_3216Metric,
+R7,106k,Prototype1:R_1206_3216Metric,
+R8,820,Prototype1:R_1206_3216Metric,
+R9,106k,Prototype1:R_1206_3216Metric,
+RV1,10k Q ADJUST,Prototype1:Potentiometer_Bourns_3296W_Vertical,Bourns 3296W-1-103LF
+RV2,100k dual gang,Prototype1:PDB182_K_DirectMount,Bourns PDB182-K415K-104B3; ONE physical dual-gang pot
+TP1,VIN,Prototype1:TestPoint_Pad_D1.5mm,
+TP2,BP,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,
+TP3,Vout_AC_Coupled,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,
+U1,INA849D,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,INA849DR
+U2,UAF42AU,Prototype1:SOIC-16W_7.5x10.3mm_P1.27mm,UAF42AU SOIC-16

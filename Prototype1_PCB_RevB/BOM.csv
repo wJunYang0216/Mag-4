@@ -1,0 +1,43 @@
+Reference,Value,MPN or selection,Footprint,Assembly note
+U1,INA849DR,INA849DR,Prototype1:SOIC-8_3.9x4.9mm_P1.27mm,
+U2,NE5532D8R2G,NE5532D8R2G,Prototype1:SOIC-8_3.9x4.9mm_P1.27mm,
+U3,NE5532D8R2G,NE5532D8R2G,Prototype1:SOIC-8_3.9x4.9mm_P1.27mm,
+J1,COIL INPUT,"Phoenix MKDS 1,5/2-5,08","Prototype1:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+J2,POWER +/-10V,"Phoenix MKDS 1,5/3-5,08","Prototype1:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+J3,ANALOG OUT,"Phoenix MKDS 1,5/2-5,08","Prototype1:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+J4,FREQ GANG A,"Phoenix MKDS 1,5/3-5,08","Prototype1:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+J5,FREQ GANG B,"Phoenix MKDS 1,5/3-5,08","Prototype1:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+R1,1M,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R2,1M,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R3,60.4,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R4,50k 0.1%,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R5,50k 0.1%,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R6,50k 0.1%,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R7,50k 0.1%,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R8,820,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+RV1,10k Q ADJUST,3296W-1-103LF,Prototype1:Potentiometer_Bourns_3296W_Vertical,
+C1,1n 1%,PFR5102F100J11L4BULK,Prototype1:C_Rect_L7.2mm_W4.5mm_P5.00mm,
+C2,1n 1%,PFR5102F100J11L4BULK,Prototype1:C_Rect_L7.2mm_W4.5mm_P5.00mm,
+C3,10u 25V X7R,,Prototype1:C_1210_3225Metric,
+C4,10u 25V X7R,,Prototype1:C_1210_3225Metric,
+R9,100k,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R10,360k,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R11,1k,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+R12,100k,,Prototype1:R_0805_2012Metric,0.1% thin film preferred
+C5,100n 50V X7R,,Prototype1:C_0805_2012Metric,
+C6,100n 50V X7R,,Prototype1:C_0805_2012Metric,
+C7,100n 50V X7R,,Prototype1:C_0805_2012Metric,
+C8,100n 50V X7R,,Prototype1:C_0805_2012Metric,
+C9,100n 50V X7R,,Prototype1:C_0805_2012Metric,
+C10,100n 50V X7R,,Prototype1:C_0805_2012Metric,
+C11,10u 25V X7R,,Prototype1:C_1210_3225Metric,
+C12,10u 25V X7R,,Prototype1:C_1210_3225Metric,
+TP1,VIN,,Prototype1:TestPoint_Pad_D1.5mm,
+TP2,BP,,Prototype1:TestPoint_Pad_D1.5mm,
+TP3,OUT,,Prototype1:TestPoint_Pad_D1.5mm,
+TP4,GND,,Prototype1:TestPoint_Pad_D1.5mm,
+H1,M3,,Prototype1:MountingHole_3.2mm_M3,
+H2,M3,,Prototype1:MountingHole_3.2mm_M3,
+H3,M3,,Prototype1:MountingHole_3.2mm_M3,
+H4,M3,,Prototype1:MountingHole_3.2mm_M3,
+POT_EXTERNAL,Dual 100k linear,PDB182-K415K-104B3,Panel mounted,Wire gangs to J4/J5; not an on-board footprint

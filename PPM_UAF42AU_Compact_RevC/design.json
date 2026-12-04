@@ -1,0 +1,406 @@
+{
+  "root": "9c96fb4b-3792-4dfe-af13-ca04fd6b0d9a",
+  "components": [
+    {
+      "ref": "C1",
+      "value": "10-15nF",
+      "footprint": "Prototype1:C_1206_3216Metric",
+      "uuid": "2e625ea6-480b-48d1-963b-470f0dbbb740",
+      "nets": {
+        "1": "Net-(C1-Pad1)",
+        "2": "/VIN"
+      },
+      "x": 50,
+      "y": 39,
+      "rot": 0
+    },
+    {
+      "ref": "C2",
+      "value": "10-15nF",
+      "footprint": "Prototype1:C_1206_3216Metric",
+      "uuid": "962c757e-3e91-4832-ba4b-4e2c591216b8",
+      "nets": {
+        "1": "/BP",
+        "2": "/BP_AC_Coupled"
+      },
+      "x": 54,
+      "y": 50,
+      "rot": 180
+    },
+    {
+      "ref": "C3",
+      "value": "10-15nF",
+      "footprint": "Prototype1:C_1206_3216Metric",
+      "uuid": "4552060a-874c-4bad-a5d6-437948ba9650",
+      "nets": {
+        "1": "/V_out",
+        "2": "/Vout_AC_Coupled"
+      },
+      "x": 71,
+      "y": 60,
+      "rot": 0
+    },
+    {
+      "ref": "C5",
+      "value": "100n C0G 50V",
+      "footprint": "Prototype1:C_1206_3216Metric",
+      "uuid": "bcded28e-f554-4ea3-b4f4-7ac55c2fd676",
+      "nets": {
+        "1": "/VCC",
+        "2": "GND"
+      },
+      "x": 44.475,
+      "y": 40.5,
+      "rot": 90
+    },
+    {
+      "ref": "C6",
+      "value": "100n C0G 50V",
+      "footprint": "Prototype1:C_1206_3216Metric",
+      "uuid": "f49e3906-da84-46d0-98ee-35a56c1b4393",
+      "nets": {
+        "1": "/VEE",
+        "2": "GND"
+      },
+      "x": 44.475,
+      "y": 51.5,
+      "rot": 270
+    },
+    {
+      "ref": "C7",
+      "value": "100n C0G 50V",
+      "footprint": "Prototype1:C_1206_3216Metric",
+      "uuid": "cabdf2c9-ab9f-4ad9-9280-032b617de39c",
+      "nets": {
+        "1": "/VCC",
+        "2": "GND"
+      },
+      "x": 73.5,
+      "y": 47.1,
+      "rot": 0
+    },
+    {
+      "ref": "C8",
+      "value": "100n C0G 50V",
+      "footprint": "Prototype1:C_1206_3216Metric",
+      "uuid": "ad5f2e82-df3a-4aa2-840e-7ab7d6b3a9d7",
+      "nets": {
+        "1": "/VEE",
+        "2": "GND"
+      },
+      "x": 73.5,
+      "y": 51,
+      "rot": 0
+    },
+    {
+      "ref": "H1",
+      "value": "M3",
+      "footprint": "Prototype1:MountingHole_3.2mm_M3",
+      "uuid": "28d06f8a-e63c-4e7a-82cc-b9ed1d763299",
+      "nets": {},
+      "x": 24,
+      "y": 24,
+      "rot": 0
+    },
+    {
+      "ref": "H2",
+      "value": "M3",
+      "footprint": "Prototype1:MountingHole_3.2mm_M3",
+      "uuid": "2dbbfe45-a207-4a2b-8e60-819190f48dbf",
+      "nets": {},
+      "x": 84,
+      "y": 24,
+      "rot": 0
+    },
+    {
+      "ref": "H3",
+      "value": "M3",
+      "footprint": "Prototype1:MountingHole_3.2mm_M3",
+      "uuid": "9a111234-5eeb-433e-b76f-eed4ef4b1c31",
+      "nets": {},
+      "x": 24,
+      "y": 81,
+      "rot": 0
+    },
+    {
+      "ref": "H4",
+      "value": "M3",
+      "footprint": "Prototype1:MountingHole_3.2mm_M3",
+      "uuid": "2e2fc91c-f68d-4b1d-af55-5e0d09a40a11",
+      "nets": {},
+      "x": 84,
+      "y": 81,
+      "rot": 0
+    },
+    {
+      "ref": "J1",
+      "value": "COIL INPUT",
+      "footprint": "Prototype1:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "uuid": "3017ff65-8a41-4d3f-9560-c5ee989cb2c0",
+      "nets": {
+        "1": "/COIL_P",
+        "2": "/COIL_N"
+      },
+      "x": 26,
+      "y": 43.46,
+      "rot": 270
+    },
+    {
+      "ref": "J2",
+      "value": "POWER +/-10V",
+      "footprint": "Prototype1:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+      "uuid": "d2c1fe64-d9a5-4a09-9d2a-0d941e5519a0",
+      "nets": {
+        "1": "/VCC",
+        "2": "GND",
+        "3": "/VEE"
+      },
+      "x": 35,
+      "y": 77,
+      "rot": 0
+    },
+    {
+      "ref": "J3",
+      "value": "Output",
+      "footprint": "Prototype1:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "uuid": "473591d1-e597-47f0-818e-5bbb9a356f68",
+      "nets": {
+        "1": "/Vout_AC_Coupled",
+        "2": "GND"
+      },
+      "x": 83,
+      "y": 60,
+      "rot": 90
+    },
+    {
+      "ref": "R1",
+      "value": "2M",
+      "footprint": "Prototype1:R_1206_3216Metric",
+      "uuid": "4dbc1173-36cb-462e-aec9-e023808199be",
+      "nets": {
+        "1": "/COIL_P",
+        "2": "GND"
+      },
+      "x": 35,
+      "y": 40,
+      "rot": 90
+    },
+    {
+      "ref": "R2",
+      "value": "2M",
+      "footprint": "Prototype1:R_1206_3216Metric",
+      "uuid": "7cf8ba67-e3b1-4ca5-a51e-14dfbcb1e1ad",
+      "nets": {
+        "1": "/COIL_N",
+        "2": "GND"
+      },
+      "x": 35,
+      "y": 52,
+      "rot": 270
+    },
+    {
+      "ref": "R3",
+      "value": "5.1",
+      "footprint": "Prototype1:R_1206_3216Metric",
+      "uuid": "8dc55eeb-f040-434b-b679-4e6429be053d",
+      "nets": {
+        "1": "/RG_N",
+        "2": "/RG_P"
+      },
+      "x": 36.8,
+      "y": 46,
+      "rot": 270
+    },
+    {
+      "ref": "R4",
+      "value": "TBD",
+      "footprint": "Prototype1:R_1206_3216Metric",
+      "uuid": "f60dd5a3-d232-469e-ab60-6f8d1cb92a54",
+      "nets": {
+        "1": "/V_out",
+        "2": "Net-(U2-AUXILIARYOPAMP-IN)"
+      },
+      "x": 58,
+      "y": 58,
+      "rot": 90
+    },
+    {
+      "ref": "R5",
+      "value": "1k",
+      "footprint": "Prototype1:R_1206_3216Metric",
+      "uuid": "ea41c908-316c-45ee-9161-662e28d92b63",
+      "nets": {
+        "1": "Net-(U2-AUXILIARYOPAMP-IN)",
+        "2": "GND"
+      },
+      "x": 63,
+      "y": 58,
+      "rot": 90
+    },
+    {
+      "ref": "R6",
+      "value": "106k",
+      "footprint": "Prototype1:R_1206_3216Metric",
+      "uuid": "2d3a738c-99b6-4acf-8d8c-b60b16321fe3",
+      "nets": {
+        "1": "/VIN",
+        "2": "GND"
+      },
+      "x": 53,
+      "y": 35,
+      "rot": 0
+    },
+    {
+      "ref": "R7",
+      "value": "106k",
+      "footprint": "Prototype1:R_1206_3216Metric",
+      "uuid": "dd8eba07-2419-49a5-bf6d-ebd57ca876a4",
+      "nets": {
+        "1": "/BP_AC_Coupled",
+        "2": "GND"
+      },
+      "x": 50,
+      "y": 54,
+      "rot": 90
+    },
+    {
+      "ref": "R8",
+      "value": "820",
+      "footprint": "Prototype1:R_1206_3216Metric",
+      "uuid": "18b3c474-5f5c-460f-afe0-72c9e7c186ce",
+      "nets": {
+        "1": "/Qadj",
+        "2": "/QLOW"
+      },
+      "x": 54,
+      "y": 43,
+      "rot": 0
+    },
+    {
+      "ref": "R9",
+      "value": "106k",
+      "footprint": "Prototype1:R_1206_3216Metric",
+      "uuid": "8909acaa-0c50-45b1-af08-d08a96919444",
+      "nets": {
+        "1": "/Vout_AC_Coupled",
+        "2": "GND"
+      },
+      "x": 75.5,
+      "y": 64,
+      "rot": 270
+    },
+    {
+      "ref": "RV1",
+      "value": "10k Q ADJUST",
+      "footprint": "Prototype1:Potentiometer_Bourns_3296W_Vertical",
+      "uuid": "1b74e112-4d6f-4956-9f9d-8c3a88a3beb5",
+      "nets": {
+        "1": "/QLOW",
+        "2": "GND",
+        "3": "GND"
+      },
+      "x": 53,
+      "y": 65,
+      "rot": 0
+    },
+    {
+      "ref": "RV2",
+      "value": "100k dual gang",
+      "footprint": "Prototype1:PDB182_K_DirectMount",
+      "uuid": "f00e89bb-913f-43ca-ac64-793abdfa4fcd",
+      "nets": {
+        "1": "/HP",
+        "2": "/INT1",
+        "3": "/INT1",
+        "4": "/BP",
+        "5": "Net-(RV2B-2)",
+        "6": "Net-(RV2B-2)"
+      },
+      "x": 64,
+      "y": 24,
+      "rot": 0
+    },
+    {
+      "ref": "TP1",
+      "value": "VIN",
+      "footprint": "Prototype1:TestPoint_Pad_D1.5mm",
+      "uuid": "3584891b-5de2-4c25-afde-74a338cf6f1f",
+      "nets": {
+        "1": "/VIN"
+      },
+      "x": 52,
+      "y": 30,
+      "rot": 0
+    },
+    {
+      "ref": "TP2",
+      "value": "BP",
+      "footprint": "TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded",
+      "uuid": "217c4671-ebb7-4085-8134-2ca806b769de",
+      "nets": {
+        "1": "/BP"
+      },
+      "x": 70,
+      "y": 56,
+      "rot": 0
+    },
+    {
+      "ref": "TP3",
+      "value": "Vout_AC_Coupled",
+      "footprint": "TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded",
+      "uuid": "bfa720ef-ed1b-4d12-92df-30688ce767f7",
+      "nets": {
+        "1": "/Vout_AC_Coupled"
+      },
+      "x": 77,
+      "y": 69,
+      "rot": 0
+    },
+    {
+      "ref": "U1",
+      "value": "INA849D",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "uuid": "c53e22aa-4d4c-46a3-9ceb-48a61dec526b",
+      "nets": {
+        "1": "/COIL_P",
+        "2": "/RG_N",
+        "3": "/RG_P",
+        "4": "/COIL_N",
+        "5": "/VEE",
+        "6": "GND",
+        "7": "Net-(C1-Pad1)",
+        "8": "/VCC"
+      },
+      "x": 42,
+      "y": 46,
+      "rot": 0
+    },
+    {
+      "ref": "U2",
+      "value": "UAF42AU",
+      "footprint": "Prototype1:SOIC-16W_7.5x10.3mm_P1.27mm",
+      "uuid": "a5a6bf0f-15bd-4490-a898-4aeb2a38cff8",
+      "nets": {
+        "1": "unconnected-(U2-LOW-PASSVO-Pad1)",
+        "2": "GND",
+        "3": "/VIN",
+        "4": "/Qadj",
+        "5": "/BP_AC_Coupled",
+        "6": "Net-(U2-AUXILIARYOPAMP-IN)",
+        "7": "/V_out",
+        "8": "/BP",
+        "9": "/INT1",
+        "10": "/VEE",
+        "11": "/VCC",
+        "12": "GND",
+        "13": "unconnected-(U2-VIN1-Pad13)",
+        "14": "/HP",
+        "15": "GND",
+        "16": "Net-(RV2B-2)"
+      },
+      "x": 65,
+      "y": 46,
+      "rot": 0
+    }
+  ]
+}

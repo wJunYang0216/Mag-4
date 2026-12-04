@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "Prototype1")(type "KiCad")(uri "${KIPRJMOD}/Prototype1.pretty")(options "")(descr "Bundled verified package footprints")))
