@@ -1,0 +1,2 @@
+HSE14-384225P.step: unmodified Same Sky manufacturer CAD, downloaded 2026-11-17; source https://www.sameskydevices.com/product/resource/3dmodel/hse14-384225p ; terms https://www.sameskydevices.com/cad-model-terms . Engineering reference only; manufacturer dimensions take precedence.
+TO-220 body model uses KiCad library; its trimmed visual leads do not represent purchased uncut lead length. Assembly uses uncut ST L7805ACV leads.

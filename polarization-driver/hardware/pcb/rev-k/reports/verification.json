@@ -1,0 +1,29 @@
+{
+  "status": "Single +12V-input engineering prototype; hardware validation outstanding",
+  "input_connector": {
+    "J1.1": "+12V",
+    "J1.2": "GND"
+  },
+  "negative_supply_nets": 0,
+  "generated_rail": "+5V via U10 L7805ACV",
+  "mcu_power": "J3.11 output to CN7-6 E5V; J3.10 3.3V return from powered Nucleo",
+  "pin_net_connections_verified": 198,
+  "unchanged_original_component_netmaps": 59,
+  "board_mm": [
+    100,
+    100
+  ],
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "required_heatsink_C_per_W_max": 10,
+  "total_5V_load_budget_mA": 250,
+  "bench_validated": false,
+  "visual_review": "Final schematic power section and layout rendered and inspected",
+  "source_sha256": {
+    "Polarization_Nucleo_F446RE_RevK.kicad_sch": "b923a8be4ec80c07790216f386ca8f99c1fe516e0e1137d1b22b0a2c4a96a0bf",
+    "Polarization_Nucleo_F446RE_RevK.kicad_pcb": "a92330526f4a7660ee5adcc15157fd7552bc912cd6d74f95b0dc6db4f06f0e46"
+  }
+}

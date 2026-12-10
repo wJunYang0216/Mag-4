@@ -1,0 +1,99 @@
+Reference,Value,Footprint,Assembly
+C1,1u,Capacitor_SMD:C_0805_2012Metric,Fit
+C10,100n,Capacitor_SMD:C_0805_2012Metric,Fit
+C11,330n / 25V X7R,Capacitor_SMD:C_0805_2012Metric,Fit
+C12,100n / 16V X7R,Capacitor_SMD:C_0805_2012Metric,Fit
+C13,10u / 16V X7R,Capacitor_SMD:C_0805_2012Metric,Fit
+C14,10u / 25V X7R,Capacitor_SMD:C_1206_3216Metric,Fit
+C2,10n,Capacitor_SMD:C_0805_2012Metric,Fit
+C3,1u U1-8,Capacitor_SMD:C_0805_2012Metric,Fit
+C4,1u U1-6,Capacitor_SMD:C_0805_2012Metric,Fit
+C5,1u U3,Capacitor_SMD:C_0805_2012Metric,Fit
+C6,100n U2,Capacitor_SMD:C_0805_2012Metric,Fit
+C8,100n U4,Capacitor_SMD:C_0805_2012Metric,Fit
+C9,100n / 16V,Capacitor_SMD:C_0805_2012Metric,Fit
+D1,SMBJ28A,Diode_SMD:D_SMB,Fit
+D2,US1D-E3/61T,Diode_SMD:D_SMA,Fit
+D4,SMBJ33CA,Diode_SMD:D_SMB,Fit
+D5,MMSZ5242BT1G,Diode_SMD:D_SOD-123,Fit
+D6,MMSZ5242BT1G,Diode_SMD:D_SOD-123,Fit
+D7,MMSZ5242BT1G,Diode_SMD:D_SOD-123,Fit
+D8,MMSZ5242BT1G,Diode_SMD:D_SOD-123,Fit
+H1,MountingHole_3.2mm_M3,MountingHole_3.2mm_M3,Fit
+H2,MountingHole_3.2mm_M3,MountingHole_3.2mm_M3,Fit
+H3,MountingHole_3.2mm_M3,MountingHole_3.2mm_M3,Fit
+H4,MountingHole_3.2mm_M3,MountingHole_3.2mm_M3,Fit
+J1,+12V / GND ONLY,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Fit
+J2,COIL,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Fit
+J3,NUCLEO-F446RE CABLE,Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical,Fit
+J4,FLOATING RX,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Fit
+J5,RAW SHUNT SENSE,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Fit
+J6,LEGACY RX TEST ONLY,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,DNP
+J7,DRIVER TEST ONLY,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",DNP
+J8,TX ENABLE 3V3,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Fit
+Q1,IRF530,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q10,IRL540NPBF,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q11,IRL540NPBF,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q12,IRL540NPBF,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q13,IRL540NPBF,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q14,IRL540NPBF,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q15,IRL540NPBF,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q4,IRF9640,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q5,IRF530,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q6,2N3904,Package_TO_SOT_THT:TO-92_Inline,Fit
+Q7,2N3904,Package_TO_SOT_THT:TO-92_Inline,Fit
+Q8,IRL540NPBF,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+Q9,IRL540NPBF,Package_TO_SOT_THT:TO-220-3_Vertical,Fit
+R1,22,Resistor_SMD:R_0805_2012Metric,Fit
+R10,1k / 0.1%,Resistor_SMD:R_0805_2012Metric,Fit
+R11,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R12,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R13,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R14,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R15,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R16,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R17,10k,Resistor_SMD:R_0805_2012Metric,Fit
+R18,10k,Resistor_SMD:R_0805_2012Metric,Fit
+R19,1.5k / 0.1%,Resistor_SMD:R_0805_2012Metric,Fit
+R2,22,Resistor_SMD:R_0805_2012Metric,Fit
+R20,1k,Resistor_SMD:R_0805_2012Metric,Fit
+R21,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R22,270,Resistor_SMD:R_0805_2012Metric,Fit
+R23,270,Resistor_SMD:R_0805_2012Metric,Fit
+R24,270,Resistor_SMD:R_0805_2012Metric,Fit
+R25,270,Resistor_SMD:R_0805_2012Metric,Fit
+R26,1k,Resistor_SMD:R_0805_2012Metric,Fit
+R27,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R28,910 / 1%,Resistor_SMD:R_0805_2012Metric,Fit
+R29,100,Resistor_SMD:R_0805_2012Metric,Fit
+R3,2.2,Resistor_SMD:R_0805_2012Metric,Fit
+R30,100,Resistor_SMD:R_0805_2012Metric,Fit
+R31,10M,Resistor_SMD:R_0805_2012Metric,Fit
+R32,100,Resistor_SMD:R_0805_2012Metric,Fit
+R33,100,Resistor_SMD:R_0805_2012Metric,Fit
+R34,10M,Resistor_SMD:R_0805_2012Metric,Fit
+R35,100,Resistor_SMD:R_0805_2012Metric,Fit
+R36,100,Resistor_SMD:R_0805_2012Metric,Fit
+R37,10M,Resistor_SMD:R_0805_2012Metric,Fit
+R38,100,Resistor_SMD:R_0805_2012Metric,Fit
+R39,100,Resistor_SMD:R_0805_2012Metric,Fit
+R4,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R40,10M,Resistor_SMD:R_0805_2012Metric,Fit
+R5,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R6,100k,Resistor_SMD:R_0805_2012Metric,Fit
+R7,10k,Resistor_SMD:R_0805_2012Metric,Fit
+R8,10k,Resistor_SMD:R_0805_2012Metric,Fit
+R9,0.25 / 2W / 1%,ProjectFootprints:R_CRG2512,Fit
+U1,LTC1693-1,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Fit
+U10,L7805ACV,ProjectFootprints:L7805_HSE14_384225P_Assembly,Fit
+U2,ADG5412F,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,Fit
+U3,LTC1693-5,Package_SO:MSOP-8_3x3mm_P0.65mm,Fit
+U4,INA241A1IDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Fit
+U5,SN74AHCT125PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Fit
+U6,VOM1271T,ProjectFootprints:VOM1271T_SOP4,Fit
+U7,VOM1271T,ProjectFootprints:VOM1271T_SOP4,Fit
+U8,VOM1271T,ProjectFootprints:VOM1271T_SOP4,Fit
+U9,VOM1271T,ProjectFootprints:VOM1271T_SOP4,Fit
+HS1,Same Sky HSE14-384225P,Included in U10 assembly footprint,Fit; rotated90; solder feet GND
+HW1,"M3 x 8mm screw, M3 nut and washer",U10 to HS1 bolt,Fit before soldering regulator
+TIM1,Thin thermal compound layer,U10 metal tab to HS1,Fit; direct GND metal contact

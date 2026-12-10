@@ -1,0 +1,81 @@
+{
+  "board_outline_mm": [
+    20,
+    0,
+    120,
+    120
+  ],
+  "board_size_mm": [
+    100,
+    120
+  ],
+  "heatsink": "Same Sky HSE14-384225P",
+  "nominal_envelope_xy_mm": [
+    69.2,
+    0.5,
+    110.8,
+    25.5
+  ],
+  "envelope_including_0p5mm_allowance": [
+    68.7,
+    0,
+    111.3,
+    26
+  ],
+  "envelope_overlaps_other_footprints": [],
+  "nearest_footprint_clearances_mm": [
+    [
+      "J7",
+      0.545
+    ],
+    [
+      "H2",
+      1.225
+    ],
+    [
+      "R9",
+      1.525
+    ],
+    [
+      "C12",
+      1.995
+    ],
+    [
+      "C11",
+      1.995
+    ],
+    [
+      "R28",
+      2.025
+    ]
+  ],
+  "mounting_holes_xy_drill_mm": [
+    [
+      77.3,
+      13.0,
+      2.7
+    ],
+    [
+      102.7,
+      13.0,
+      2.7
+    ]
+  ],
+  "pin_pitch_mm": 25.4,
+  "manufacturer_pin_diameter_mm": 2.3,
+  "manufacturer_recommended_hole_mm": "2.67 +/-0.10",
+  "heatsink_base_z_mm": 0,
+  "bolt_axis_z_mm": 18.3,
+  "heatsink_height_mm": 38.1,
+  "regulator_rear_face_y_mm": 13.75,
+  "manufacturer_STEP_plate_face_y_from_pin_line_mm": 0.75,
+  "regulator_pin_row_y_mm": 16.9,
+  "regulator_generic_model_raise_mm": 2.295,
+  "alignment": "Heatsink STEP bolt axis and regulator model bolt axis both x90/z18.3; back face y13.75",
+  "factory_uncut_leads": "ST L78 L=13..14mm; raised body approx5..6mm leaves sufficient through-board lead for1.6mmPCB. Generic 3D model leads are trimmed visuals.",
+  "original_four_mounting_holes_retained": true,
+  "prototype_physical_fit_tested": false,
+  "mounting_holes": "2.70mm finished plated holes, 4.2mm solder pads; U10 assembly pads4/5 GND",
+  "front_copper_keepout": "Fin/base envelope excluding U10 lead pocket; back layer permits grounded mounting-pad routes",
+  "heatsink_feet_soldered": true
+}

@@ -1,0 +1,37 @@
+{
+  "status": "Rev L lower-cost isolated MOSFET engineering prototype",
+  "input": "+12V / GND only",
+  "pin_net_connections_verified": 254,
+  "unchanged_RevK_pin_maps": 63,
+  "bidirectional_pair_topology_audit": "PASS; common sources, isolated PV gate drive, opposed body diodes",
+  "wide_current_paths_1p2mm": {
+    "('COIL_TOP', 'R9', '2', 'Q8', '2')": true,
+    "('BOTTOM', 'Q1', '2', 'Q10', '2')": true,
+    "('COIL_A', 'Q9', '2', 'J2', '1')": true,
+    "('COIL_B', 'Q11', '2', 'J2', '2')": true,
+    "('S_TXA', 'Q8', '3', 'Q9', '3')": true,
+    "('S_TXB', 'Q10', '3', 'Q11', '3')": true
+  },
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity": 0,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "board_mm": [
+    100,
+    100
+  ],
+  "bench_validated": false,
+  "initial_timing_ms": {
+    "all_open": 20,
+    "turn_on": 100
+  },
+  "required_gate_checks": "Every MOSFET Vgs >=5V ON and <1V OFF over intended temperature; timing must be measured",
+  "regulator_heatsink": "<=10 C/W; mechanical selection still unresolved",
+  "total_5V_budget_mA": 250,
+  "visual_review": "Final transfer schematic and full PCB layout rendered and inspected",
+  "source_sha256": {
+    "Polarization_Nucleo_F446RE_RevL.kicad_sch": "78ce858443d1701860631b211baef4e0055510ecf7e96aae757af046873182e0",
+    "Polarization_Nucleo_F446RE_RevL.kicad_pcb": "2e63b0d75247c999e57e315546dd00e4e2dc65ca146e7c9657b70288988d44b0"
+  }
+}

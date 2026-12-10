@@ -1,0 +1,39 @@
+{
+  "status": "Rev M lower-cost isolated MOSFET engineering prototype",
+  "input": "+12V / GND only",
+  "pin_net_connections_verified": 256,
+  "unchanged_RevK_pin_maps": 62,
+  "bidirectional_pair_topology_audit": "PASS; common sources, isolated PV gate drive, opposed body diodes",
+  "wide_current_paths_1p2mm": {
+    "('TOP', 'Q4', '2', 'R9', '1')": true,
+    "('+12V', 'J1', '1', 'Q4', '3')": true,
+    "('COIL_TOP', 'R9', '2', 'Q8', '2')": true,
+    "('BOTTOM', 'Q1', '2', 'Q10', '2')": true,
+    "('COIL_A', 'Q9', '2', 'J2', '1')": true,
+    "('COIL_B', 'Q11', '2', 'J2', '2')": true,
+    "('S_TXA', 'Q8', '3', 'Q9', '3')": true,
+    "('S_TXB', 'Q10', '3', 'Q11', '3')": true
+  },
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity": 0,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "board_mm": [
+    100,
+    120
+  ],
+  "bench_validated": false,
+  "initial_timing_ms": {
+    "all_open": 20,
+    "turn_on": 100
+  },
+  "required_gate_checks": "Every MOSFET Vgs >=5V ON and <1V OFF over intended temperature; timing must be measured",
+  "regulator_heatsink": "Same Sky HSE14-384225P; two 2.70mm plated ground solder mounts; bolt axis z18.3 aligned",
+  "total_5V_budget_mA": 250,
+  "source_sha256": {
+    "Polarization_Nucleo_F446RE_RevM.kicad_sch": "dfc21c3f2781fb274be411c7007207295f9c8747b3410a13cb04c2c3075938e4",
+    "Polarization_Nucleo_F446RE_RevM.kicad_pcb": "fc4b38c9418327a88f4b4b50ed8dea31df05fd8376e55ce4db137e71d273f7d9"
+  },
+  "visual_review": "Final schematic, PCB layout and assembled heatsink 3D model rendered and inspected"
+}

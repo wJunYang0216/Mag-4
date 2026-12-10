@@ -1,0 +1,110 @@
+{
+  "revision": "N",
+  "outline_nominal_mm": [
+    20.0,
+    20.0,
+    120.0,
+    120.0
+  ],
+  "board_size_mm": [
+    100,
+    100
+  ],
+  "size_limit_mm": [
+    100,
+    100
+  ],
+  "size_limit_check": "PASS",
+  "heatsink": "HSE14-384225P",
+  "rotation_deg": 90,
+  "heatsink_center_xy_mm": [
+    103,
+    43
+  ],
+  "heatsink_envelope_xy_mm": [
+    90.5,
+    22.2,
+    115.5,
+    63.8
+  ],
+  "envelope_with_0p5mm_allowance": [
+    90,
+    21.7,
+    116,
+    64.3
+  ],
+  "heatsink_overhang_mm": 0,
+  "projected_overlap_exceptions": {
+    "C11": "Specified low-height MLCC in 3mm base recess",
+    "C12": "Specified low-height MLCC in 3mm base recess"
+  },
+  "other_component_envelope_intersections": [],
+  "nearest_nonpocket_footprint_gaps_mm": [
+    [
+      "J6",
+      0.905
+    ],
+    [
+      "R28",
+      1.025
+    ],
+    [
+      "U2",
+      1.125
+    ],
+    [
+      "R7",
+      2.295
+    ],
+    [
+      "C14",
+      2.525
+    ],
+    [
+      "C1",
+      2.695
+    ]
+  ],
+  "mounts_xy_finished_drill_mm": [
+    [
+      103.0,
+      30.3,
+      2.7
+    ],
+    [
+      103.0,
+      55.7,
+      2.7
+    ]
+  ],
+  "mounts": "4.2mm plated GND solder pads for tinned 2.3mm feet; pitch25.4mm",
+  "recess_nominal_mm": 3,
+  "recess_minimum_allowing_0p5mm_tolerance_mm": 2.5,
+  "C11_max_body_mm": 1.35,
+  "C12_max_body_mm": 0.95,
+  "solder_allowance_mm": 0.2,
+  "C11_max_installed_mm": 1.55,
+  "C12_max_installed_mm": 1.15,
+  "calculated_C11_vertical_gap_mm": 0.95,
+  "calculated_C12_vertical_gap_mm": 1.35,
+  "regulator_bolt_axis_xyz_mm": [
+    103,
+    43,
+    18.3
+  ],
+  "regulator_back_face_x_mm": 103.75,
+  "regulator_center_pin_xy_mm": [
+    106.9,
+    43
+  ],
+  "heatsink_height_mm": 38.1,
+  "H2_old_xy_mm": [
+    116,
+    24
+  ],
+  "H2_new_xy_mm": [
+    116,
+    75
+  ],
+  "physical_assembly_or_thermal_tested": false
+}
