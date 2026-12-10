@@ -14,7 +14,6 @@ This folder contains the polarization coil driver design. The driver powers the 
 - [Rev I relay board](hardware/pcb/rev-i/): preserved KiCad files and original manufacturing package.
 - [Previous KiCad versions](hardware/pcb/previous-versions/): early AWG19 designs, Rev D through Rev H, and the draft relay adapter.
 - [LTspice — Rev G](simulation/ltspice/rev-g/): simulation files, results, and Python analysis script.
-- [Firmware](firmware/): still to be added.
 
 Open the `.kicad_pro` files in KiCad 10. Keep the included symbols and footprints with each project. For simulation, open the `.asc` file in LTspice.
 
